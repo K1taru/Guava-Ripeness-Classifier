@@ -30,6 +30,8 @@ This Arduino prototype is for people exploring how to sort guavas by ripeness. P
 
 The sketch expects the LCD at I2C address `0x27`. If yours uses a different address, update the constructor near the top of the sketch. See the [wiring guide](src/Wiring_Guide.md) for setup and troubleshooting details.
 
+> **Safety and liability disclaimer:** These guides and sketches are provided for educational purposes. Building, wiring, and operating the system is at your own risk. You are responsible for checking the instructions, components, and local electrical requirements before use. The project author is not liable for injury, property damage, equipment damage, crop loss, or other losses arising from use of this project.
+
 ## How classification works
 
 The current `guava_v7.ino` sketch reads the MQ3 sensor on analog pin `A0` once per scan and applies these raw-reading ranges:
